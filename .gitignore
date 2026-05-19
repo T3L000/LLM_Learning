@@ -1,0 +1,42 @@
+# Default to publishing learning records only.
+*
+
+# Repository metadata and collaboration context.
+!.gitignore
+!README.md
+
+# Learning records.
+!_learning_records/
+!_learning_records/**
+
+# Never publish common heavy or generated artifacts if ignore rules are later relaxed.
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+*.csv
+*.tsv
+*.parquet
+*.zip
+*.7z
+*.rar
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.mp4
+*.avi
+*.mov
+*.cache
+__pycache__/
+.ipynb_checkpoints/
+output/
+outputs/
+data/
+datasets/
+models/
+checkpoints/
